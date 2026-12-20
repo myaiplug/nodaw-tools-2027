@@ -14,6 +14,7 @@ const tools = [
       'Lossless format conversion and audio extraction from video. Browser-native.',
     accent: 'signal' as const,
     href: '/convert',
+    image: '/convert-icon.jpg',
   },
   {
     id: 'trim',
@@ -23,6 +24,7 @@ const tools = [
       'Precision waveform editor with select, cut, fade, reverse, and full undo.',
     accent: 'signal' as const,
     href: '/trim',
+    icon: 'trim',
   },
   {
     id: 'fx',
@@ -32,6 +34,7 @@ const tools = [
       'Studio effects with real-time preview and professional chain presets.',
     accent: 'tungsten' as const,
     href: '/fx',
+    icon: 'fx',
   },
   {
     id: 'vocals',
@@ -41,6 +44,7 @@ const tools = [
       'Isolate vocals from any stereo track using center-channel extraction.',
     accent: 'signal' as const,
     href: '/vocals',
+    icon: 'vocals',
   },
   {
     id: 'karaoke',
@@ -50,6 +54,7 @@ const tools = [
       'Create karaoke tracks. Remove vocals, adjust key and tempo.',
     accent: 'tungsten' as const,
     href: '/karaoke',
+    icon: 'karaoke',
   },
   {
     id: 'master',
@@ -59,6 +64,7 @@ const tools = [
       'Professional mastering chain: compressor, limiter, EQ, stereo widener.',
     accent: 'signal' as const,
     href: '/master',
+    icon: 'master',
   },
   {
     id: 'icon',
@@ -68,6 +74,7 @@ const tools = [
       'Generate ICO files with embedded resolutions. Perfect for favicons and apps.',
     accent: 'tungsten' as const,
     href: '/icon',
+    icon: 'icon',
   },
 ];
 
