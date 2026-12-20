@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --void: #040405;
+  --graphite: #0C0C10;
+  --panel: #141418;
+  --elevated: #1A1A20;
+  --signal: #5CFF9E;
+  --signal-dim: #3DBF78;
+  --tungsten: #FF9F5A;
+  --metal: #8A92A0;
+  --text: #E8EAEF;
+  --text-muted: #6B7280;
+  --text-dim: #4B5563;
+  --peak: #FF5A5A;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--void);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(92, 255, 158, 0.3);
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--void);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--panel);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--elevated);
+}
